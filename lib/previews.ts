@@ -1,0 +1,18 @@
+export const previews: Record<string, string> = {
+  piece: "/previews/piece.jpg",
+  cellogen: "/previews/cellogen.jpg",
+  costura: "/previews/costura.jpg",
+  cwtp: "/previews/cwtp.jpg",
+  divine: "/previews/divine.jpg",
+  gauravkharya: "/previews/gauravkharya.jpg",
+  inclen: "/previews/inclen.jpg",
+  mpaicon: "/previews/mpaicon.jpg",
+  panchamrut: "/previews/panchamrut.jpg",
+  pioneer: "/previews/pioneer.jpg",
+  redhat: "/previews/redhat.jpg",
+  ruralvoice: "/previews/ruralvoice.jpg",
+  ruralworld: "/previews/ruralworld.jpg",
+  shakti: "/previews/shakti.jpg",
+  thalassemics: "/previews/thalassemics.jpg",
+  tyagi: "/previews/tyagi.jpg",
+};

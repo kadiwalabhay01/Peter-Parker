@@ -12,7 +12,7 @@ export default function ContactDetailsSection() {
                 Email
               </p>
               <a
-                className="mt-1.5 inline-block border-b pb-0.5 text-[clamp(20px,2vw,30px)]"
+                className="mt-1.5 inline-block break-all border-b pb-0.5 text-[clamp(18px,2vw,30px)]"
                 href={"mailto:" + profile.email}
               >
                 {profile.email}

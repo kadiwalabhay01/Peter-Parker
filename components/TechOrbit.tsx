@@ -28,7 +28,7 @@ const iconProps = {
 const rings: OrbitRing[] = [
   {
     id: "inner",
-    sizeClass: "w-[44%] h-[44%]",
+    sizeClass: "w-[46%] h-[46%]",
     duration: "34s",
     direction: "cw",
     initialOffset: 24,
@@ -197,7 +197,7 @@ const rings: OrbitRing[] = [
   },
   {
     id: "outer",
-    sizeClass: "w-[92%] h-[92%]",
+    sizeClass: "w-[88%] h-[88%]",
     duration: "64s",
     direction: "cw",
     initialOffset: 18,
@@ -283,7 +283,7 @@ export default function TechOrbit() {
 
   return (
     <div
-      className="relative mx-auto aspect-square w-full max-w-[min(86vw,640px)] select-none"
+      className="relative mx-auto aspect-square w-full max-w-[min(82vw,640px)] select-none"
       role="region"
       aria-label="Interactive technology stack orbit"
     >
@@ -359,7 +359,7 @@ export default function TechOrbit() {
                           aria-pressed={selected?.id === item.id}
                           title={item.name}
                           className={[
-                            "flex size-[clamp(40px,8vw,58px)] items-center justify-center rounded-full border bg-[#121111]/95 backdrop-blur-sm transition-all duration-300",
+                            "flex size-[clamp(30px,8vw,58px)] items-center justify-center rounded-full border bg-[#121111]/95 backdrop-blur-sm transition-all duration-300",
                             isActive
                               ? "scale-110 border-silk text-ink shadow-[0_0_24px_rgba(255,88,73,0.35)]"
                               : "border-rule text-muted hover:border-silk/80 hover:text-ink",
@@ -386,12 +386,12 @@ export default function TechOrbit() {
             ? `${active.name} (${active.category}). Click to reset core`
             : "System core"
         }
-        className="absolute! top-1/2 left-1/2 z-4 flex size-[22%] min-w-[96px] min-h-[96px] -translate-x-1/2 -translate-y-1/2 flex-col items-center justify-center rounded-full border border-rule bg-[#090909] px-2 text-center shadow-[0_0_50px_rgba(255,88,73,0.14)] transition-all duration-300 hover:border-silk/60"
+        className="absolute! top-1/2 left-1/2 z-4 flex size-[24%] min-w-[68px] min-h-[68px] -translate-x-1/2 -translate-y-1/2 flex-col items-center justify-center rounded-full border border-rule bg-[#090909] px-1.5 text-center shadow-[0_0_50px_rgba(255,88,73,0.14)] transition-all duration-300 hover:border-silk/60"
       >
-        <span className="text-[clamp(8px,1.05vw,11px)] font-medium uppercase tracking-[0.22em] text-silk transition-all duration-200">
+        <span className="text-[clamp(7px,1.6vw,11px)] font-medium uppercase tracking-[0.18em] text-silk transition-all duration-200">
           {active ? active.category : "System"}
         </span>
-        <span className="mt-0.5 font-sans text-[clamp(12px,1.7vw,20px)] font-bold leading-tight tracking-[0.04em] text-ink transition-all duration-200">
+        <span className="mt-0.5 font-sans text-[clamp(10px,2.4vw,20px)] font-bold leading-tight tracking-[0.03em] text-ink transition-all duration-200">
           {active ? active.name : "CORE"}
         </span>
       </button>

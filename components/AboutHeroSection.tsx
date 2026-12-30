@@ -5,7 +5,7 @@ import { aboutPillars, profile, stats } from "@/lib/data";
 export default function AboutHeroSection() {
   return (
     <>
-      <section className="relative isolate flex items-end px-[6vw] desktop:px-[5vw] pt-[96px] pb-[34px] h-[300px] desktop:h-[clamp(360px,54svh,680px)] desktop:pb-[52px]">
+      <section className="relative isolate flex items-end px-[6vw] desktop:px-[5vw] pt-[104px] pb-[34px] min-h-[290px] desktop:h-[clamp(360px,54svh,680px)] desktop:pb-[52px]">
         <WebScene small />
         <div className="flex w-full flex-col items-start justify-between gap-4 desktop:flex-row desktop:items-end">
           <div>
@@ -67,7 +67,7 @@ export default function AboutHeroSection() {
           </div>
 
           <div>
-            <p className="mb-6 max-w-[28ch] font-serif text-[clamp(30px,3.3vw,64px)] font-normal leading-[1.06] tracking-tight">
+            <p className="mb-6 max-w-[28ch] font-serif text-[clamp(26px,3.3vw,64px)] font-normal leading-[1.06] tracking-tight">
               I build <i className="text-silk">thoughtful, fast</i> websites
               that hold up in real use.
             </p>
@@ -120,7 +120,7 @@ export default function AboutHeroSection() {
         <div className="mt-14 grid grid-cols-2 gap-y-8 gap-x-6 border-t border-rule pt-10 text-center desktop:mt-20 desktop:grid-cols-4 desktop:pt-12">
           {stats.map((stat) => (
             <div key={stat.label}>
-              <p className="font-serif text-[clamp(38px,4.4vw,76px)] leading-[.95] tracking-[-.045em] text-ink">
+              <p className="font-serif text-[clamp(30px,4.4vw,76px)] leading-[.95] tracking-[-.045em] text-ink">
                 {stat.value}
               </p>
               <p className="mt-2 text-[13px] font-normal text-muted desktop:text-[14px]">

@@ -6,7 +6,7 @@ export const metadata = { title: "Contact" };
 export default function Contact() {
   return (
     <article>
-      <section className="relative isolate flex items-end px-[6vw] desktop:px-[5vw] pt-[96px] pb-[34px] h-[280px] desktop:h-[clamp(340px,46svh,560px)] desktop:pb-[52px]">
+      <section className="relative isolate flex items-end px-[6vw] desktop:px-[5vw] pt-[104px] pb-[34px] min-h-[270px] desktop:h-[clamp(340px,46svh,560px)] desktop:pb-[52px]">
         <WebScene small />
         <div className="flex w-full flex-col items-start justify-between gap-4 desktop:flex-row desktop:items-end">
           <div>

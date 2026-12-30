@@ -12,7 +12,7 @@ export default function ContactCtaSection() {
       </h2>
       <div className="mt-9 flex flex-col items-start gap-6 desktop:mt-12 desktop:flex-row desktop:items-end desktop:justify-between">
         <a
-          className="border-b pb-0.5 text-[clamp(20px,2.4vw,42px)] leading-[1.35]"
+          className="break-all border-b pb-0.5 text-[clamp(18px,2.4vw,42px)] leading-[1.35]"
           href={"mailto:" + profile.email}
         >
           {profile.email}

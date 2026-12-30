@@ -36,8 +36,11 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en" className="scheme-dark bg-paper motion-safe:scroll-smooth">
-      <body className="group isolate font-sans font-medium leading-[1.45] tracking-tight text-ink selection:bg-silk selection:text-white [&.dragging]:cursor-grabbing [&.dragging]:select-none [&_:is(a,button,input)]:z-3 [&_:is(a,button,input):not(.fixed)]:relative [&_:is(a,button)]:transition-colors [&_:is(a,button)]:duration-240 [&_:is(a,button):hover]:text-silk [&_button]:cursor-pointer [&_:focus-visible]:outline-2 [&_:focus-visible]:outline-silk [&_:focus-visible]:outline-offset-4 motion-reduce:[&_*]:transition-none!">
+    <html
+      lang="en"
+      className="scheme-dark overflow-x-clip bg-paper motion-safe:scroll-smooth"
+    >
+      <body className="group isolate overflow-x-clip font-sans font-medium leading-[1.45] tracking-tight text-ink selection:bg-silk selection:text-white [&.dragging]:cursor-grabbing [&.dragging]:select-none [&_:is(a,button,input)]:z-3 [&_:is(a,button,input):not(.fixed)]:relative [&_:is(a,button)]:transition-colors [&_:is(a,button)]:duration-240 [&_:is(a,button):hover]:text-silk [&_button]:cursor-pointer [&_:focus-visible]:outline-2 [&_:focus-visible]:outline-silk [&_:focus-visible]:outline-offset-4 motion-reduce:[&_*]:transition-none!">
         <a
           href="#main"
           className="fixed -left-[300px] z-10! bg-paper focus:left-2.5"

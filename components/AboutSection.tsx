@@ -48,7 +48,7 @@ export default function AboutSection() {
         </div>
 
         <div>
-          <p className="mb-6 max-w-[28ch] font-serif text-[clamp(30px,3.3vw,64px)] font-normal leading-[1.06] tracking-tight">
+          <p className="mb-6 max-w-[28ch] font-serif text-[clamp(26px,3.3vw,64px)] font-normal leading-[1.06] tracking-tight">
             I craft <i className="text-silk">reliable, fast</i> web interfaces
             for teams that care about the details.
           </p>
@@ -99,7 +99,7 @@ export default function AboutSection() {
       <div className="mt-14 grid grid-cols-2 gap-y-8 gap-x-6 border-t border-rule pt-10 text-center desktop:mt-20 desktop:grid-cols-4 desktop:pt-12">
         {stats.map((stat) => (
           <div key={stat.label}>
-            <p className="font-serif text-[clamp(38px,4.4vw,76px)] leading-[.95] tracking-[-.045em] text-ink">
+            <p className="font-serif text-[clamp(30px,4.4vw,76px)] leading-[.95] tracking-[-.045em] text-ink">
               {stat.value}
             </p>
             <p className="mt-2 text-[13px] font-normal text-muted desktop:text-[14px]">

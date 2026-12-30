@@ -31,6 +31,7 @@ export default function ProjectExplorer({
         .includes(q.toLowerCase().trim()),
   );
   const [selected, select] = useState(projects[0].id);
+  const [hoveredId, setHoveredId] = useState<string | null>(null);
   const current = rows.find((p) => p.id === selected) ?? rows[0];
   if (!featured)
     return (
@@ -155,41 +156,71 @@ export default function ProjectExplorer({
     );
   return (
     <>
-      <ul>
-        {rows.map((p) => (
-          <li className="border-t border-rule last:border-b" key={p.id}>
-            <a
-              className="group/work grid grid-cols-[1fr_22px] items-center gap-[9px] py-6 desktop:grid-cols-[1.25fr_1fr_32px] desktop:gap-[4vw] desktop:py-[30px]"
-              href={p.url}
-              target="_blank"
-              rel="noreferrer"
+      <ul onMouseLeave={() => setHoveredId(null)}>
+        {rows.map((p) => {
+          const preview = previews[p.id];
+          const showPreview = hoveredId === p.id && Boolean(preview);
+          return (
+            <li
+              className="relative border-t border-rule last:border-b"
+              key={p.id}
+              onMouseEnter={() => setHoveredId(p.id)}
             >
-              <span className="font-serif text-[clamp(29px,8.7vw,40px)] leading-[.93] tracking-[-.045em] transition-transform duration-380 group-hover/work:translate-x-[1vw] desktop:text-[clamp(38px,4.45vw,94px)]">
-                {p.title}
-              </span>
-              <small className="col-start-1 max-w-[32em] text-[clamp(14px,1.1vw,18px)] font-normal text-muted desktop:col-auto">
-                {notes[p.id] ??
-                  (p.id === "semmeet"
-                    ? "Development preview"
-                    : new URL(p.url).hostname.replace(/^www\./, ""))}
-              </small>
-              <b
-                className="relative border-t border-r before:absolute before:top-0 before:right-0 before:origin-right before:-rotate-45 before:bg-current col-start-2 row-start-1 size-[13px] border-t-[1.5px] border-r-[1.5px] transition-transform duration-320 before:h-[1.5px] before:w-[17px] group-hover/work:translate-x-1 group-hover/work:-translate-y-1 desktop:col-auto desktop:row-auto desktop:size-[17px] desktop:before:w-[22px]"
-                aria-hidden
-              />
-            </a>
-            {p.extra && (
               <a
-                className="inline-block border-b text-[14px] mb-5"
-                href={p.extra.url}
+                className="group/work grid grid-cols-[1fr_22px] items-center gap-[9px] py-6 desktop:grid-cols-[1.15fr_1fr_32px] desktop:gap-[3vw] desktop:py-[30px]"
+                href={p.url}
                 target="_blank"
                 rel="noreferrer"
               >
-                {p.extra.label}
+                <span className="font-serif text-[clamp(29px,8.7vw,40px)] leading-[.93] tracking-[-.045em] transition-transform duration-380 group-hover/work:translate-x-[1vw] desktop:text-[clamp(38px,4.45vw,94px)]">
+                  {p.title}
+                </span>
+                <small className="col-start-1 max-w-[32em] text-[clamp(14px,1.1vw,18px)] font-normal text-muted desktop:col-auto">
+                  {notes[p.id] ??
+                    (p.id === "semmeet"
+                      ? "Development preview"
+                      : new URL(p.url).hostname.replace(/^www\./, ""))}
+                </small>
+                <b
+                  className="relative border-t border-r before:absolute before:top-0 before:right-0 before:origin-right before:-rotate-45 before:bg-current col-start-2 row-start-1 size-[13px] border-t-[1.5px] border-r-[1.5px] transition-transform duration-320 before:h-[1.5px] before:w-[17px] group-hover/work:translate-x-1 group-hover/work:-translate-y-1 desktop:col-auto desktop:row-auto desktop:size-[17px] desktop:before:w-[22px]"
+                  aria-hidden
+                />
               </a>
-            )}
-          </li>
-        ))}
+              {preview && (
+                <div
+                  aria-hidden="true"
+                  className={`pointer-events-none fixed top-1/2 right-[8vw] z-5 hidden w-[clamp(240px,24vw,380px)] -translate-y-1/2 overflow-hidden border border-rule bg-[#151414] shadow-[0_24px_70px_rgba(0,0,0,0.65)] transition-all duration-300 [@media(hover:hover)_and_(min-width:980px)]:block ${
+                    showPreview
+                      ? "scale-100 opacity-100"
+                      : "scale-95 opacity-0"
+                  }`}
+                >
+                  <img
+                    src={preview}
+                    alt=""
+                    className="aspect-[135/85] h-auto w-full object-cover"
+                    width={1350}
+                    height={850}
+                  />
+                  <div className="flex items-center justify-between gap-3 border-t border-rule px-3.5 py-2.5 text-[12px] text-muted">
+                    <span>{p.category}</span>
+                    <span className="text-silk">{p.stack[0]}</span>
+                  </div>
+                </div>
+              )}
+              {p.extra && (
+                <a
+                  className="inline-block border-b text-[14px] mb-5"
+                  href={p.extra.url}
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  {p.extra.label}
+                </a>
+              )}
+            </li>
+          );
+        })}
       </ul>
       {!rows.length && (
         <p className="mx-[6vw] desktop:mx-[5vw]">

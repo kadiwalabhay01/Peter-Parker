@@ -16,6 +16,19 @@ export const metadata: Metadata = {
     "React",
     "developer portfolio",
   ],
+  openGraph: {
+    type: "website",
+    title: "Abhay Sharma | Frontend Developer",
+    description:
+      "Frontend Developer building responsive, API-driven websites with React, Next.js and Tailwind CSS.",
+    siteName: "Abhay Sharma",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Abhay Sharma | Frontend Developer",
+    description:
+      "Frontend Developer building responsive, API-driven websites with React, Next.js and Tailwind CSS.",
+  },
 };
 export default function RootLayout({
   children,

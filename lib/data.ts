@@ -201,3 +201,92 @@ export const skills = [
   },
   { name: "Programming languages", items: ["Python", "Java", "C++"] },
 ];
+
+export const stats = [
+  { value: `${projects.length}+`, label: "Websites & client builds" },
+  { value: "1.5+ yrs", label: "Production frontend work" },
+  { value: "50+", label: "API-driven pages at INCLEN" },
+  { value: "4", label: "Sectors served" },
+];
+
+export const aboutPillars = [
+  {
+    index: "01",
+    title: "Responsive first",
+    copy: "Menus, grids and typography tuned so nothing breaks on narrow phones or wide monitors.",
+  },
+  {
+    index: "02",
+    title: "Clean architecture",
+    copy: "Reusable React and Next.js layouts wired to real REST APIs without unnecessary bloat.",
+  },
+  {
+    index: "03",
+    title: "Real-world polish",
+    copy: "Forms that keep your progress, fast loads, SEO-ready markup and accessible contrast.",
+  },
+];
+
+export const capabilities = [
+  {
+    index: "01",
+    title: "Frontend & UI",
+    description:
+      "Fast, responsive interfaces built with React, Next.js, TypeScript and Tailwind CSS — translating design ideas into crisp, reliable screens.",
+    tags: ["Next.js", "React", "TypeScript", "Tailwind CSS"],
+  },
+  {
+    index: "02",
+    title: "API-Driven Platforms",
+    description:
+      "Structured multi-page websites powered by REST APIs and server-side rendering, built to scale cleanly across dozens of dynamic routes.",
+    tags: ["REST APIs", "SSR", "Component Systems", "PHP"],
+  },
+  {
+    index: "03",
+    title: "Flows & Performance",
+    description:
+      "End-to-end registration and payment flows, custom admin publishing tools, Core Web Vitals tuning, WCAG accessibility and SEO markup.",
+    tags: ["Core Web Vitals", "WCAG", "SEO", "JSON-LD"],
+  },
+];
+
+export const experience = [
+  {
+    period: "Oct 2026 — Present",
+    company: "Page Worldwide",
+    location: "Noida",
+    role: "Frontend Developer",
+    summary:
+      "Building responsive client websites, healthcare research portals and event registration platforms with Next.js, React and TypeScript.",
+  },
+  {
+    period: "Jul 2025 — Sep 2026",
+    company: "OakyWeb",
+    location: "Noida",
+    role: "Frontend Developer",
+    summary:
+      "Delivered frontend builds across healthcare, nonprofit, hospitality and business websites before continuing in the same role post-merger.",
+  },
+];
+
+export const processSteps = [
+  {
+    index: "01",
+    title: "Understand",
+    description:
+      "Clarify the audience, content structure, API needs and mobile priorities before writing a single component.",
+  },
+  {
+    index: "02",
+    title: "Build & Refine",
+    description:
+      "Assemble reusable React and Next.js layouts with clean responsive spacing, crisp typography and real-world edge-case testing.",
+  },
+  {
+    index: "03",
+    title: "Ship & Optimize",
+    description:
+      "Tune Core Web Vitals, accessibility contrast, SEO metadata and cross-browser behavior so the launch holds up in production.",
+  },
+];

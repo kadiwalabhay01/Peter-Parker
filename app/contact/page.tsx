@@ -1,37 +1,32 @@
 import WebScene from "@/components/WebScene";
-import { profile } from "@/lib/data";
+import ContactDetailsSection from "@/components/ContactDetailsSection";
+
 export const metadata = { title: "Contact" };
+
 export default function Contact() {
   return (
-    <section className="relative isolate flex items-end desktop:items-center px-[6vw] desktop:px-[5vw] h-[92svh] min-h-[690px] pb-[50px] desktop:h-auto desktop:min-h-[max(620px,calc(100svh_-_100px))] desktop:pb-0">
-      <WebScene />
-      <div>
-        <h1 className="pointer-events-none font-serif leading-[.93] tracking-[-.045em] mb-5 text-[18vw] desktop:mb-[50px] desktop:text-[11vw]">
-          Say <i>hello.</i>
-        </h1>
-        <a
-          className="border-b text-[5.4vw] leading-[1.8] desktop:text-[clamp(19px,2.3vw,50px)]"
-          href={"mailto:" + profile.email}
-        >
-          {profile.email}
-        </a>
-        <br />
-        <a
-          className="border-b text-[5.4vw] leading-[1.8] desktop:text-[clamp(19px,2.3vw,50px)]"
-          href="tel:+919756396006"
-        >
-          {profile.phone}
-        </a>
-        <p className="mt-6">
-          <a
-            className="border-b leading-[1.8]"
-            download
-            href="/Abhay-Sharma-CV.pdf"
-          >
-            Download CV
-          </a>
-        </p>
-      </div>
-    </section>
+    <article>
+      <section className="relative isolate flex items-end px-[6vw] desktop:px-[5vw] pt-[96px] pb-[34px] h-[280px] desktop:h-[clamp(340px,46svh,560px)] desktop:pb-[52px]">
+        <WebScene small />
+        <div className="flex w-full flex-col items-start justify-between gap-4 desktop:flex-row desktop:items-end">
+          <div>
+            <p className="mb-3 flex items-center gap-2.5 text-[12px] uppercase tracking-[0.2em] text-muted">
+              <span
+                aria-hidden="true"
+                className="inline-block size-2 rounded-full bg-silk"
+              />
+              Contact
+            </p>
+            <h1 className="pointer-events-none font-serif text-[16vw] leading-[.9] tracking-[-.045em] desktop:text-[length:min(13vw,22vh)]">
+              Say <i>hello.</i>
+            </h1>
+          </div>
+          <p className="max-w-[28ch] text-[14px] text-muted desktop:text-right desktop:text-[16px]">
+            Available for collaborations, roles and interesting frontend work.
+          </p>
+        </div>
+      </section>
+      <ContactDetailsSection />
+    </article>
   );
 }
